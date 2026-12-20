@@ -3,10 +3,9 @@ export default function AboutPage() {
     <section>
       <h1 className="font-bold">AboutPage</h1>
       <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusamus,
-        voluptatem? Aliquid beatae ipsum sint possimus in, deleniti quis
-        consequatur quod ipsa eveniet qui iste officia ipsam quibusdam saepe
-        voluptas molestiae?
+        Libreria è un'applicazione web che permette di consultare un catalogo di
+        libri divisi per genere, pensata per un'esperienza adatta ad ogni tipo
+        di lettore.
       </p>
     </section>
   );

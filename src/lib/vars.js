@@ -12,3 +12,5 @@ export const navLinks = [
     path: "/books",
   },
 ];
+
+export const apiUrl = "http://localhost:3000/";
