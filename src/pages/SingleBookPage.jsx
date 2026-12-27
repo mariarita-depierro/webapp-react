@@ -20,6 +20,7 @@ export default function SingleBookPage() {
         await new Promise((resolve) => setTimeout(resolve, 2000));
 
         const response = await fetch(`${apiUrl}books/${id}`);
+        /* console.log(response); */
 
         if (!response.ok) {
           if (response.status === 404 || response.status === 400) {
@@ -31,11 +32,11 @@ export default function SingleBookPage() {
         }
 
         const data = await response.json();
-        console.log(data);
+        /*  console.log(data); */
 
         setBook(data);
       } catch (e) {
-        console.log(e.message);
+        /* console.log(e.message); */
         setError(e.message);
       } finally {
         setIsLoading(false);
