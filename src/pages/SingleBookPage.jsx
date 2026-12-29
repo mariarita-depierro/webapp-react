@@ -4,6 +4,7 @@ import { useNavigate, useParams } from "react-router";
 import { apiUrl } from "../lib/vars";
 import Spinner from "../components/ui/Spinner";
 import Alert from "../components/ui/Alert";
+import DeleteBook from "../components/features/DeleteBook";
 
 export default function SingleBookPage() {
   const [book, setBook] = useState(null);
@@ -73,6 +74,7 @@ export default function SingleBookPage() {
               Add
               <ShoppingCart />
             </button>
+            <DeleteBook id={id} />
           </div>
         </>
       )}
