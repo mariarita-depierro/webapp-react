@@ -1,6 +1,6 @@
 import { ShoppingCart } from "lucide-react";
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { apiUrl } from "../lib/vars";
 import Spinner from "../components/ui/Spinner";
 import Alert from "../components/ui/Alert";
@@ -74,6 +74,13 @@ export default function SingleBookPage() {
               Add
               <ShoppingCart />
             </button>
+            <Link
+              className="my-3 px-2 py-1  bg-cream text-dark-blue-navy
+        border-2 border-dark-blue-navy rounded-2xl cursor-pointer font-bold"
+              to={`/update-book/${id}`}
+            >
+              Edit book
+            </Link>
             <DeleteBook id={id} />
           </div>
         </>
